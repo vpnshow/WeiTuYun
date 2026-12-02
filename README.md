@@ -9,7 +9,7 @@
 > [!NOTE]
 > **30 秒看懂唯兔云(WeiTuYun)**
 >
-> [访问官网](https://eoht.net/serve/airport/weitu) · [查看套餐与优惠码](https://eoht.net/serve/airport/weitu#weitu-vpn-plans) · [查看测速图](https://eoht.net/serve/airport/weitu#weitu-speed-test) · [查看机场推荐一览表](https://eoht.net/serve/airport/summary#vpn-airport-plan-comparison)
+> <a href="https://eoht.net/serve/airport/weitu" target="_blank" rel="sponsored noreferrer">访问官网</a> · [查看套餐与优惠码](https://eoht.net/serve/airport/weitu#weitu-vpn-plans) · [查看测速图](https://eoht.net/serve/airport/weitu#weitu-speed-test) · [查看机场推荐一览表](https://eoht.net/serve/airport/summary#vpn-airport-plan-comparison)
 >
 > - **入门方案**：节日限时套餐 ¥14.90/月、100GB/月；限量年付版 ¥79.90/年、45GB/月。
 > - **使用方式**：支持通用订阅，节点统一 1 倍率；另有一次性不限时流量包。
